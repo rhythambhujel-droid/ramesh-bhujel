@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pathivara Bhanda Vartan - Harkate, Ilam</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+    body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+    /* Fade up animation */
+    .fade-up { opacity: 0; transform: translateY(20px); transition: all 0.8s ease; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    /* Hero overlay text */
+    .hero-text { position: absolute; top:50%; left:50%; transform:translate(-50%, -50%); text-align:center; color:white; }
+    .hero-text h1 { font-size:3rem; font-weight:700; text-shadow:2px 2px 10px rgba(0,0,0,0.5);}
+    .hero-text p { font-size:1.3rem; margin-top:10px; text-shadow:1px 1px 8px rgba(0,0,0,0.5);}
+    /* Scroll animations for buttons and cards */
+    .btn-primary { background-color:#FF7F50; color:white; padding:0.7rem 1.5rem; border-radius:8px; font-weight:600; transition:0.3s; }
+    .btn-primary:hover { background-color:#FF4500; transform:translateY(-3px); }
+</style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- Hero Section -->
+<section class="relative h-screen">
+    <img src="https://nepaltraveller.com/images/main/1730027469.sidetrackimageKanyam_ilaM.jpg" alt="Store Hero" class="w-full h-full object-cover">
+    <div class="hero-text fade-up visible">
+        <h1>Pathivara Bhanda Vartan</h1>
+        <p>Household Essentials, Electricals, Buckets & More in Harkate, Ilam</p>
+        <a href="#products" class="btn-primary mt-6 inline-block">Shop Now</a>
+    </div>
+</section>
+
+<!-- Navigation -->
+<nav class="sticky top-0 bg-white shadow-md z-50">
+    <ul class="flex justify-center space-x-6 py-4 font-semibold">
+        <li><a href="#home" class="hover:text-orange-500">Home</a></li>
+        <li><a href="#about" class="hover:text-orange-500">About</a></li>
+        <li><a href="#products" class="hover:text-orange-500">Products</a></li>
+        <li><a href="#reviews" class="hover:text-orange-500">Reviews</a></li>
+        <li><a href="#contact" class="hover:text-orange-500">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- About Section -->
+<section id="about" class="py-24 fade-up">
+    <div class="max-w-5xl mx-auto text-center">
+        <h2 class="text-4xl font-bold mb-6 text-orange-500">About Us</h2>
+        <p class="text-lg leading-relaxed">Pathivara Bhanda Vartan is a trusted general store in Harkate, Ilam, offering a wide range of household essentials including utensils, electricals, buckets, and more. We focus on quality, affordability, and excellent customer service to make your shopping experience delightful.</p>
+    </div>
+</section>
+
+<!-- Products Section -->
+<section id="products" class="py-24 bg-gray-100 fade-up">
+    <div class="max-w-6xl mx-auto text-center">
+        <h2 class="text-4xl font-bold mb-12 text-orange-500">Our Products</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Product Card -->
+            <div class="bg-white shadow-lg rounded-xl overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1ONE9B8RkNzw1MdpKqVN6w9ZO1bG89wk6CA&s" alt="Utensils" class="w-full h-48 object-cover">
+                <div class="p-5 text-center">
+                    <h3 class="text-xl font-semibold mb-2">Utensils</h3>
+                    <p>High-quality kitchen utensils for daily use.</p>
+                </div>
+            </div>
+            <div class="bg-white shadow-lg rounded-xl overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWhIu_b08uZhbnB-baTS0Np6ecH8SMTb1urA&s" alt="Electricals" class="w-full h-48 object-cover">
+                <div class="p-5 text-center">
+                    <h3 class="text-xl font-semibold mb-2">Electricals</h3>
+                    <p>Reliable electrical appliances for your home.</p>
+                </div>
+            </div>
+            <div class="bg-white shadow-lg rounded-xl overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV072DapZiyCPmqroVf39bjhZ85GgPlr4MFg&s" alt="Buckets" class="w-full h-48 object-cover">
+                <div class="p-5 text-center">
+                    <h3 class="text-xl font-semibold mb-2">Buckets & Storage</h3>
+                    <p>Durable buckets and storage containers.</p>
+                </div>
+            </div>
+            <div class="bg-white shadow-lg rounded-xl overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9_eZbXKQXhp1qt2M3O9xhYnD3p_DFIPu-Ow&s" alt="More Items" class="w-full h-48 object-cover">
+                <div class="p-5 text-center">
+                    <h3 class="text-xl font-semibold mb-2">More Items</h3>
+                    <p>Gifts and Presents .</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Reviews Section -->
+<section id="reviews" class="py-24 fade-up">
+    <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl font-bold mb-12 text-orange-500">Customer Reviews</h2>
+        <div class="space-y-6">
+            <div class="bg-orange-50 p-6 rounded-xl shadow-md">"Great variety and excellent service. Highly recommended!" – Subash</div>
+            <div class="bg-orange-50 p-6 rounded-xl shadow-md">"Friendly staff and quality products. I always come here!" – Dinesh</div>
+            <div class="bg-orange-50 p-6 rounded-xl shadow-md">"Affordable prices and everything I need under one roof." – Chayya</div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-24 bg-gray-100 fade-up">
+    <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-5xl font-bold mb-8 text-orange-500">Contact Us</h2>
+        <p class="mb-4 text-lg">Visit our store or reach out via phone or email:</p>
+        <p class="mb-6 font-semibold">Phone: +977-9852644947 | Email: info@natiramesh55.com</p>
+        <h3 class="text-2xl font-semibold mb-4">Our Location</h3>
+        <p class="mb-6 text-lg">Near Sibu Thakali, Harkate, Ilam, Nepal</p>
+        <a href="https://www.google.com/maps/place/PATHIVARA+BHANDA+BARTAN+%26+VERAITIES/@26.8441584,88.0846114,624m/data=!3m2!1e3!4b1!4m6!3m5!1s0x39e5c9cbee0983e5:0xbf23d735092c123c!8m2!3d26.8441584!4d88.0846114!16s%2Fg%2F11t_xl8hpl?entry=ttu&g_ep=EgoyMDI1MTAyNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="inline-block bg-orange-500 text-white text-2xl font-bold py-5 px-10 rounded-xl shadow-lg hover:bg-orange-600 transition duration-300">Open in Google Maps</a>
+        
+    </div>
+</section>
+<!-- Footer -->
+<footer class="bg-orange-500 text-white text-center py-8">
+    <p>&copy; 2025 Pathivara Bhanda Vartan, Harkate, Ilam. All Rights Reserved.</p>
+</footer>
+
+<!-- Scroll animation script -->
+<script>
+const faders = document.querySelectorAll('.fade-up');
+window.addEventListener('scroll', () => {
+    faders.forEach(fade => {
+        const top = fade.getBoundingClientRect().top;
+        const trigger = window.innerHeight * 0.85;
+        if(top < trigger){ fade.classList.add('visible'); }
+    });
+});
+</script>
+
+</body>
+</html>
